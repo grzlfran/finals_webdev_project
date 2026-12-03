@@ -1,0 +1,95 @@
+html, body {
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1b4d5c;
+    margin: 0;
+    padding: 0;
+}
+
+.auth-center-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.auth-logo {
+    height: 72px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+.split-wrapper,
+.left-image-panel,
+.right-login-panel {
+    min-height: 100vh;
+}
+
+.left-image-panel {
+    background-color: #198754;
+    background-image: url('https://images.pexels.com/photos/30944087/pexels-photo-30944087.jpeg?cs=srgb&dl=pexels-107932638-30944087.jpg&fm=jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.right-login-panel {
+    background-color: #1b4d5c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 20px;
+}
+
+.square-card {
+    margin: 0 auto;
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 26px 32px;
+    border: 2px solid #198754;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-top {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.site-title {
+    color: #198754;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+.tagline {
+    color: #333333;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.square-card .mb-4 {
+    margin-bottom: 14px !important;
+}
+
+.same-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
